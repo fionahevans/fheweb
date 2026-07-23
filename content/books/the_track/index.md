@@ -12,10 +12,6 @@ tags:
 title: The Track
 share: false
 ---
-<!--
-
--->
-
 <img src="EBook_and_Paperback.jpg" alt="The Track book">
 
 <i>What would you do if your perfect life collapsed?</i>
