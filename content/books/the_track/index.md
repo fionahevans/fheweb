@@ -1,10 +1,12 @@
 ---
-date: "2025-12-23T00:00:00Z"
+date: "2026-03-23T00:00:00Z"
 image:
   alt:  The Track book cover, featuring an photograph of a Bibbulmun Track marker nailed to a jarrah tree. 
   focal_point: Smart
-summary: Lee’s perfect life unravels fast. The man she planned to be with forever dumps her and a humiliating clash with her new boss forces her to quit her dream job. Desperate to find a new life purpose, she makes a brave, rash decision to hike the Bibbulmun Track—a thousand-kilometre walking trail through the south-west of Western Australia. Her brand-new boots carry her along a wind-swept coastline and through ancient forests, but ultimately Lee is on a journey of self-discovery.
-showFooter: false
+  preview_only: true
+summary: "Lee’s perfect life unravels fast. The man she planned to be with forever dumps her and a humiliating clash with her new boss forces her to quit her dream job. Desperate to find a new life purpose, she makes a brave, rash decision to hike the Bibbulmun Track—a thousand-kilometre walking trail through the south-west of Western Australia. Her brand-new boots carry her along a wind-swept coastline and through ancient forests, but ultimately Lee is on a journey of self-discovery.
+<p>
+Click on the cover to read more and buy."
 tags:
 - Books
 title: The Track
@@ -13,6 +15,8 @@ share: false
 <!--
 
 -->
+
+<img src="EBook_and_Paperback.jpg" alt="The Track book">
 
 <i>What would you do if your perfect life collapsed?</i>
 
@@ -69,40 +73,6 @@ Coming to Audible soon!
 
 Subscribe to my newsletter on Substack to be informed when the audiobook is 
 available: https://substack.com/@fionahevans
-
-
-<p> &nbsp;</p>
-
-<b>Or ask your local bookstore or library to order the paperback:</b>
-<table style="padding: 0px;">
-<tr>
-<td style=" padding: 0px;"> Title: </td> <td style=" padding: 0px;"> The Track </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  Author: </td> <td style=" padding: 0px;"> Fiona H Evans </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  ISBN: </td> <td style=" padding: 0px;"><b> 978-1-7644622-0-4 </b></td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  Format: </td> <td style=" padding: 0px;"> Paperback, 266 pages </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  Trim size: </td> <td style=" padding: 0px;"> 198 mm x 129 mm </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  Publication Date: &nbsp; </td> <td style=" padding: 0px;">23 March 2026 </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  RRP: </td> <td style=" padding: 0px;"> AUD$29.99 incl. GST </td>
-</tr>
-<tr>
-<td style=" padding: 0px;">  Distribution: </td> <td style=" padding: 0px;"> IngramSpark </td>
-</tr>
-</table> 
-
-
-
 
 
 <h2>What Readers are Saying:</h2>    
