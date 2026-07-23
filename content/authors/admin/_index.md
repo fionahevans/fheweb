@@ -1,8 +1,7 @@
 ---
 authors:
 - admin
-bio: Mathematician and writer. Find me on X @FionaHEvans or Bluesky @fionahevans.bsky.social.
-email: "fiona.h.evans@gmail.com"
+bio: Mathematician, author and and writer of compressed stories and poetry.
 superuser: true
 title: 
 user_groups:
@@ -19,7 +18,7 @@ user_groups:
 <br/><br/><br/>
 -->
 # About Me
-I am a mathematician and writer, who loves writing compressed stories and 
+I am a mathematician, author and and writer of compressed stories and 
 poetry. I published the e-book version of my first novel, The Track, 
 in December 2025 and the paperback in March 2026. 
 

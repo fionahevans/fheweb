@@ -8,7 +8,7 @@ summary: Under The Same Moon, Fourth Australian Haiku Anthology, 1 Sep 2023
 tags:
 - published, haiku
 title: Desert Rainstorm
-share: true
+share: false
 ---
 
 <p>desert rainstorm

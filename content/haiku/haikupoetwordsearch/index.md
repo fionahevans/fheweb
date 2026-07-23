@@ -8,7 +8,7 @@ summary: Haiku Poet Word Search, 25 Jan 2025
 tags:
 - published, haiku
 title: Haiku Poet Word Search
-share: true
+share: false
 ---
 <!--
 Image by <a href="https://pixabay.com/users/bru-no-1161770/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3524800">Bruno</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3524800">Pixabay</a>

@@ -8,7 +8,7 @@ summary: Daily Haiga, 26 Jul 2025
 tags:
 - published, haiga
 title: Raindrops
-share: true
+share: false
 ---
 <!--
 

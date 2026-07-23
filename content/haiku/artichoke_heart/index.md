@@ -8,6 +8,7 @@ summary: Haiku Down Under Anthology - "A Sensory Journey", 4 Dec 2024
 tags:
 - published, haiku
 title: Artichoke Heart
+share: false
 ---
 <!--
 

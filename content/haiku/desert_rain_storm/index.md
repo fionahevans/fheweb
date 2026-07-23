@@ -8,7 +8,7 @@ summary: tinywords, 21 Oct 2022
 tags:
 - published, haiku
 title: desert rainstorm
-share: true
+share: false
 ---
 <!--
 

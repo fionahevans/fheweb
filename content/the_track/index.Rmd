@@ -10,12 +10,14 @@ comments: false
 
 <!--
 <br/><br/><br/>
--->
+
 
 
 ![](combined_image.jpg){height=200px} 
+-->
+![](Ebook_Cover_v5_200_320.jpg)
 
-
+{{< figure src="./Ebook_Cover_v5_200_320.jpg" alt="The Track Book Cover" >}}
 
 <i>What would you do if your perfect life collapsed?</i>
 
@@ -36,10 +38,10 @@ who are the traditional custodians of this country.
 
 <h2> Buy now! </h2>
 
-<a href="https://payhip.com/InkfinityPress"><img src="InkfinityPressButton.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
-<a href="https://books2read.com/u/3GnMDO?store=amazon&format=EBOOK"><img src="KindleButton.jpg" alt="Buy from Amazon" style="width:64px; height:64px; margin:0px;"></a>
-<a href="https://books2read.com/u/3GnMDO?store=apple&format=EBOOK"><img src="AppleButton.jpg" alt="Buy from Apple" style="width:64px; height:64px; margin:0px;"></a>
-<a href="https://books2read.com/u/3GnMDO?store=kobo&format=EBOOK"><img src="KoboButton.jpg" alt="Buy from Kobo" style="width:64px; height:64px; margin:0px;"></a>
+<a href="https://payhip.com/InkfinityPress"><img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
+<a href="https://books2read.com/u/3GnMDO?store=amazon&format=EBOOK"><img src="Kindle_Button.jpg" alt="Buy from Amazon" style="width:64px; height:64px; margin:0px;"></a>
+<a href="https://books2read.com/u/3GnMDO?store=apple&format=EBOOK"><img src="Apple_Button.jpg" alt="Buy from Apple" style="width:64px; height:64px; margin:0px;"></a>
+<a href="https://books2read.com/u/3GnMDO?store=kobo&format=EBOOK"><img src="Kobo_Button.jpg" alt="Buy from Kobo" style="width:64px; height:64px; margin:0px;"></a>
 
 
 <!-- 
@@ -70,7 +72,7 @@ https://www.amazon.com.au/dp/B0GC2GGSF3.
 <td style=" padding: 0px;">  Trim size: </td> <td style=" padding: 0px;"> 198 mm x 129 mm </td>
 </tr>
 <tr>
-<td style=" padding: 0px;">  Publication Date: </td> <td style=" padding: 0px;">23 March 2026 </td>
+<td style=" padding: 0px;">  Publication Date: &nbsp; </td> <td style=" padding: 0px;">23 March 2026 </td>
 </tr>
 <tr>
 <td style=" padding: 0px;">  RRP: </td> <td style=" padding: 0px;"> AUD$29.99 incl. GST </td>
@@ -177,21 +179,21 @@ Bookings: https://www.eventbrite.com.au/e/discover-the-track-with-fiona-h-evans-
 
 <h2>What Readers are Saying:</h2>    
 
-"I love how you bring the world to life with your writing in the book. 
-It's very rich description and a very enjoyable read." <br>
+<i>"I love how you bring the world to life with your writing in the book. 
+It's very rich description and a very enjoyable read." <br></i>
 
-"Really enjoying reading The Track today. Feel like it could be me." <br>
+<i>"Really enjoying reading The Track today. Feel like it could be me." <br></i>
 
-"It’s captivating! I only put it down to eat and sleep!" <br>
+<i>"It’s captivating! I only put it down to eat and sleep!" <br></i>
 
-"I have been trying to get back to reading and this has made 
-me remember why I love it so much." <br>
+<i>"I have been trying to get back to reading and this has made 
+me remember why I love it so much." <br></i>
 
-"It was a super read. So much to relate to." <br> 
+<i>"It was a super read. So much to relate to." <br> </i>
 
-"I’m loving being transported along the Bibbulmun Track and even reading it on my phone isn’t slowing me down. I can’t put it down!" 
+<i>"I’m loving being transported along the Bibbulmun Track and even reading it on my phone isn’t slowing me down. I can’t put it down!" </i>
 
-Read more reviews on <a href = "https://www.amazon.com.au/product-reviews/B0GC2GGSF3/ref=cm_cr_dp_d_show_all_top" >Amazon</a> and <a href = "https://www.goodreads.com/en/book/show/245666278-the-track">goodreads</a>. And don't forget to leave yours!
+<b>Read more reviews</b> on <a href = "https://www.amazon.com.au/product-reviews/B0GC2GGSF3/ref=cm_cr_dp_d_show_all_top" >Amazon</a> and <a href = "https://www.goodreads.com/en/book/show/245666278-the-track">goodreads</a>. And don't forget to leave yours!
 
 
 

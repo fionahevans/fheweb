@@ -8,7 +8,7 @@ summary: Micromance, 16 Jul 2025
 tags:
 - published, flash
 title: Saharan Gold
-share: true
+share: false
 ---
 
 <b>Saharan Gold</b>

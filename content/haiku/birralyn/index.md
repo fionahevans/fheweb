@@ -8,6 +8,7 @@ summary: 50-Word Stories, 27 Aug 2025
 tags:
 - published, poetry
 title: BIRRALYN means the sparks of the banksia over there
+share: false
 ---
 <!--
 https://unsplash.com/photos/aLUl0vXcI_I?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink

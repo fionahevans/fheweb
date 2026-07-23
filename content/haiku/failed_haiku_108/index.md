@@ -8,7 +8,7 @@ summary: failed haiku 108, 28 Feb 2025
 tags:
 - published, haiku, senryu
 title: failed haiku
-share: true
+share: false
 ---
 <!--
 An image of a car aproaching at night. Lights are reflecting off its headlights, making starburst effects as if seen through an artificial lens.

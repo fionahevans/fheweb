@@ -8,7 +8,7 @@ summary: Daily Haiga, 17 Mar 2024
 tags:
 - published, haiga
 title: Summer Romance
-share: true
+share: false
 ---
 <!--
 

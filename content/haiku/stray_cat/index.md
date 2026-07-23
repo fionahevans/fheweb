@@ -8,7 +8,7 @@ summary: Creatrix 68, 3 Mar 2025
 tags:
 - published, haiku, senryu
 title: Stray Thought
-share: true
+share: false
 ---
 <!--
 Image created using Microsoft Designer, prompt: A realistic image of a stray cat weaving through a garden towards a wall with a gate in it. The garden is lined with trees and bushes. It is night time, with a full moon casting a soft, eerie glow over the scene. The atmosphere is serene, with a quiet ambiance.

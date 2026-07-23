@@ -1,7 +1,7 @@
 +++
 widget = "blank" # "hero" show image but has huge font
 headless = true  # This file represents a page section.
-active = true  # Activate this widget? true/false
+active = false  # Activate this widget? true/false
 weight = 20  # Order that this section will appear.
 
 title = "The Track"
@@ -19,6 +19,8 @@ font_size = "12"
  css_class = ""
  
 +++
+
+!["The Track book cover."](/media/img/Ebook_Cover_v5_200_320.jpg) 
 
 <i>What would you do if your perfect life collapsed?</i>
 
