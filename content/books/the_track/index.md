@@ -52,7 +52,7 @@ who are the traditional custodians of this country.
 <a href="https://payhip.com/InkfinityPress">
   <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
 
-<a href="https://books2read.com/u/3GnMDO?store=amazon&format=PAPERBACK">
+<a href="https://books2read.com/u/3GnMDO?store=amazon&format=EBOOK">
   <img src="Amazon_Button.jpg" alt="Buy from Amazon" style="width:64px; height:64px; margin:0px;"></a>
   
 <a href="https://books2read.com/u/3GnMDO?store=booktopia-paperback&format=PAPERBACK">
@@ -86,3 +86,5 @@ me remember why I love it so much." <br></i>
 <i>"I’m loving being transported along the Bibbulmun Track and even reading it on my phone isn’t slowing me down. I can’t put it down!" </i>
 
 <b>Read more reviews</b> on <a href = "https://www.amazon.com.au/product-reviews/B0GC2GGSF3/ref=cm_cr_dp_d_show_all_top" >Amazon</a> and <a href = "https://www.goodreads.com/en/book/show/245666278-the-track">goodreads</a>. And don't forget to leave yours!
+
+<img src="Kalamunda_Readers_Festival_20260313.jpg" alt="Author Fiona H Evans holding a copy of her book, The Track">
