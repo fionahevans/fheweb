@@ -49,7 +49,7 @@ who are the traditional custodians of this country.
 
 <h3>Paperback </h3>
 
-<a href="https://payhip.com/InkfinityPress">
+<a href="https://shop.ingramspark.com/b/084?params=pRHoL3pGVgYbYO7l0Iw3lbTolYYRpcsTwTfXOkNUjdL">
   <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
 
 <a href="https://books2read.com/u/3GnMDO?store=amazon&format=EBOOK">
