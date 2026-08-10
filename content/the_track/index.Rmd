@@ -35,9 +35,8 @@ and visit the area, and the language, culture and history of the Noongar people
 who are the traditional custodians of this country.
 
 
-<h2> Buy now! </h2>
 
-<h3>E-book</h3> 
+<h3>Buy the e-book</h3> 
 
 <a href="https://payhip.com/InkfinityPress">
   <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
@@ -53,7 +52,7 @@ who are the traditional custodians of this country.
   <img src="Nook_Button.jpg" alt="Buy from Nook" style="width:64px; height:64px; margin:0px;"></a>
   
 
-<h3>Paperback </h3>
+<h3>Buy the paperback </h3>
 
 <a href="https://shop.ingramspark.com/b/084?params=pRHoL3pGVgYbYO7l0Iw3lbTolYYRpcsTwTfXOkNUjdL"> 
   <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
