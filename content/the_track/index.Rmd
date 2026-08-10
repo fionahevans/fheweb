@@ -15,7 +15,7 @@ comments: false
 
 ![](combined_image.jpg){height=200px} 
 -->
-![](Ebook_Cover_v5_200_320.jpg)
+![](header.jpg)
 
 
 <i>What would you do if your perfect life collapsed?</i>
