@@ -1,10 +1,10 @@
 ---
 date: "2026-03-23T00:00:00Z"
 image:
-  alt:  The Track book cover, featuring an photograph of a Bibbulmun Track marker nailed to a jarrah tree. 
+  alt:  Lee’s perfect life unravels fast. The man she planned to be with forever dumps her and a humiliating clash with her new boss forces her to quit her dream job. Desperate to find a new life purpose, she makes a brave, rash decision to hike the Bibbulmun Track—a thousand-kilometre walking trail through the south-west of Western Australia. Her brand-new boots carry her along a wind-swept coastline and through ancient forests, but ultimately Lee is on a journey of self-discovery.
   focal_point: Smart
   preview_only: true
-summary: Lee’s perfect life unravels fast. The man she planned to be with forever dumps her and a humiliating clash with her new boss forces her to quit her dream job. Desperate to find a new life purpose, she makes a brave, rash decision to hike the Bibbulmun Track—a thousand-kilometre walking trail through the south-west of Western Australia. Her brand-new boots carry her along a wind-swept coastline and through ancient forests, but ultimately Lee is on a journey of self-discovery.
+summary: Lee's brand-new boots carry her along a wind-swept coastline and through ancient forests, but ultimately she is on a journey of self-discovery.
 tags:
 - Books
 title: The Track
