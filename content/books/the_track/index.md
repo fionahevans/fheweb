@@ -65,7 +65,7 @@ who are the traditional custodians of this country.
   <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
 
 
-<h3>Newsletter</h3>
+<h3>Newsletter</h3> 
 
 
 Subscribe to my newsletter on Substack to be informed when the audiobook is 
