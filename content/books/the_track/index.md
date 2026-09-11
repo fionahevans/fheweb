@@ -59,9 +59,14 @@ who are the traditional custodians of this country.
 <a href="https://www.barnesandnoble.com/w/the-track-fiona-h-evans/1149534312">
   <img src="Barnes_Noble_Button.jpg" alt="Buy from Barnes & Noble" style="width:64px; height:64px; margin:0px;"></a>
 
-<h3>Audiobook</h3>
+<h3>Buy the Audiobook</h3>
 
-Coming to Audible soon!
+<a href="https://payhip.com/InkfinityPress">
+  <img src="Inkfinity_Press_Button.jpg" alt="Buy from Inkfinity Press" style="width:64px; height:64px; margin:0px;"></a>
+
+
+<h3>Newsletter</h3>
+
 
 Subscribe to my newsletter on Substack to be informed when the audiobook is 
 available: https://substack.com/@fionahevans
