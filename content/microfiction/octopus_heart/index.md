@@ -4,7 +4,7 @@ external_link: https://brightflash1000.com/2026/04/02/octopus-heart/
 image:
   caption: 
   focal_point: Smart
-summary: Bright Flash Literary Review, 2 April 2026
+summary: Bright Flash Literary Review, 2 Apr 2026
 tags:
 - published, microfiction
 title: Octopus Heart

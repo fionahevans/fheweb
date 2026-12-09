@@ -4,7 +4,7 @@ external_link: https://fiftywordstories.com/2025/06/30/fiona-h-evans-in-the-nuts
 image:
   caption: A picture of pecan nuts and a nutcracker, by Lynn Greyling from Pixabay. 
   focal_point: Smart
-summary: 50-Word Stories, 30 June 2025
+summary: 50-Word Stories, 30 Jun 2025
 tags:
 - published, microfiction, dribble
 title: In the Nuts
